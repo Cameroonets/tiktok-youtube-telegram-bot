@@ -6,7 +6,7 @@
 
 ```fish
 cp .env.example .env
-nano .env
+micro .env
 ```
 
 добавь токен от @botfather в `.env`:
